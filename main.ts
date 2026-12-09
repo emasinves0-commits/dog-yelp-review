@@ -5,7 +5,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "★★☆☆☆ Mike's shoes: third night I sniffed them at the door — left smelled of the dog park, right of a hot-dog stand. He swore he was at work. Two stars, one for each witness.";
+  "★☆☆☆☆ Dan's treat jar: \"last one,\" he said, with eleven still rattling. My nose counted. I ate ten. One star, Dan — exactly what you claimed was left.";
 
 // Gate guard: the sealed scorer only judges UTF-8 text of 1-200 characters.
 const charCount = [...entry].length;
