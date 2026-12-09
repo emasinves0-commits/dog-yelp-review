@@ -1,19 +1,37 @@
-# A Dog's One-Line Yelp Review
+# Dog Yelp Review — a one-line bounty entry
 
-[![make.fun](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
-[![rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/emasinves0-commits/dog-yelp-review/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
-[![reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/emasinves0-commits/dog-yelp-review/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![Bounty](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![Rank](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/emasinves0-commits/dog-yelp-review/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
+[![Reward](https://make.fun/badge/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9/emasinves0-commits/dog-yelp-review/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9)
 
-Entry for the [A Dog's One-Line Yelp Review](https://make.fun/bounty/u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9) bounty on make.fun: one short Yelp review written by a dog about everyday life, stars and all, at most 200 characters.
-
-## Entry
+This repository holds a single entry for the make.fun bounty that asks
+for a Yelp review written by a dog, all in one line. The dog gives its
+owner Dan one star after catching him lying about how many treats were
+left in the jar — a nose-counted fact-check with a very precise ending.
+The entry text, exactly as submitted, is:
 
 > ★☆☆☆☆ Dan's treat jar: "last one," he said, with eleven still rattling. My nose counted. I ate ten. One star, Dan — exactly what you claimed was left.
 
-## How it works
+## Running it
 
-`main.ts` writes the review to `/output/entry.txt` using only `node:fs` and `node:path`, so it runs identically under Node (`node --experimental-strip-types main.ts`) and Bun (`bun run main.ts`). The entry is deterministic: the same review on every run.
+The entry is produced by `main.ts`, a small TypeScript program that
+uses only Node's built-in `node:fs` and `node:path` modules. Run it
+with Node's type-stripping flag and point `MAKEFUN_OUTPUT_DIR` at the
+folder that should receive the result:
 
-## Why this one
+```sh
+MAKEFUN_OUTPUT_DIR=/output node --experimental-strip-types main.ts
+```
 
-The R1 field of 2,159 entries is flooded with vacuum monsters, dropped-cheese floor restaurants, undefeated mailmen, trash-can buffets, and generic one-star vets. Nobody makes the treat lie true. The dog's verdict is driven entirely by dog logic — a nose that counted eleven treats still rattling after Dan said "last one," then ate ten — the single star is the joke (exactly the one treat Dan claimed was left), and the last line re-reads the whole review as the dog enforcing the lie it caught.
+The program writes `entry.txt` into that directory (creating the
+directory first if needed), containing the review text above with no
+trailing newline added, and prints a one-line confirmation with the
+character count and the output path.
+
+## Length gate
+
+Before writing anything, the program counts the entry in Unicode code
+points and refuses to continue unless the count falls between 1 and
+200 characters and the text is not blank. That mirrors the bounty's
+own 1–200 character gate, so an entry that would be rejected on
+length never reaches the output file.
