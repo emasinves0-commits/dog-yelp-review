@@ -8,7 +8,7 @@ Entry for the [A Dog's One-Line Yelp Review](https://make.fun/bounty/u-namduong-
 
 ## Entry
 
-> One star for my human's throwing arm: 400 chases, zero balls thrown. He fakes, I sprint, the ball never leaves his hand. I have been reviewing an invisible ball for three years.
+> ★☆☆☆☆ Dan's treat jar: "last one," he said, with eleven still rattling. My nose counted. I ate ten. One star, Dan — exactly what you claimed was left.
 
 ## How it works
 
@@ -16,4 +16,4 @@ Entry for the [A Dog's One-Line Yelp Review](https://make.fun/bounty/u-namduong-
 
 ## Why this one
 
-The live field of 211 entries is flooded with vacuum monsters, dropped-cheese floor restaurants, undefeated mailmen, and generic one-star vets. Nobody reviews the fake throw. The dog's verdict is driven entirely by dog logic — 400 chases, zero balls — the single star is the joke (a throwing arm that has thrown nothing in three years), and the last line re-reads every sprint as a review of a ball that never existed.
+The R1 field of 2,159 entries is flooded with vacuum monsters, dropped-cheese floor restaurants, undefeated mailmen, trash-can buffets, and generic one-star vets. Nobody makes the treat lie true. The dog's verdict is driven entirely by dog logic — a nose that counted eleven treats still rattling after Dan said "last one," then ate ten — the single star is the joke (exactly the one treat Dan claimed was left), and the last line re-reads the whole review as the dog enforcing the lie it caught.
